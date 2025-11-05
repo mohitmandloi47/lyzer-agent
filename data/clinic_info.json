@@ -1,0 +1,75 @@
+{
+  "clinic_details": {
+    "name": "HealthCare Plus Clinic",
+    "address": "123 Medical Center Drive, Suite 200, Healthcare City, HC 12345",
+    "phone": "+1-555-123-4567",
+    "email": "info@healthcareplus.com",
+    "website": "www.healthcareplus.com",
+    "hours": {
+      "monday_friday": "9:00 AM - 5:00 PM",
+      "saturday": "9:00 AM - 1:00 PM",
+      "sunday": "Closed"
+    },
+    "directions": "Located in the Medical Center complex, accessible via Highway 101. Take Exit 15 and follow signs to Medical Center.",
+    "parking": {
+      "availability": "Free parking available in the Medical Center garage",
+      "location": "Underground garage with elevator access to clinic level",
+      "validation": "Parking validation provided for all patients"
+    }
+  },
+  "insurance_billing": {
+    "accepted_insurance": [
+      "Blue Cross Blue Shield",
+      "Aetna",
+      "Cigna", 
+      "UnitedHealthcare",
+      "Medicare",
+      "Medicaid",
+      "Humana"
+    ],
+    "payment_methods": [
+      "Cash",
+      "Credit cards (Visa, MasterCard, American Express)",
+      "Debit cards",
+      "Health Savings Account (HSA)",
+      "Flexible Spending Account (FSA)"
+    ],
+    "billing_policy": "Payment is due at time of service. We accept insurance co-pays and can bill your insurance directly. Uninsured patients receive a 20% discount for payment in full at time of service."
+  },
+  "visit_preparation": {
+    "first_visit_requirements": [
+      "Valid photo ID (driver's license or passport)",
+      "Insurance card",
+      "List of current medications",
+      "Previous medical records (if applicable)",
+      "Completed new patient forms"
+    ],
+    "what_to_bring": [
+      "Insurance card",
+      "Photo ID",
+      "Payment method for co-pay",
+      "List of questions for the doctor",
+      "Any relevant medical documents"
+    ],
+    "forms": "New patient forms can be downloaded from our website or completed upon arrival. Please arrive 15 minutes early for first visits."
+  },
+  "policies": {
+    "cancellation_policy": "Please provide at least 24 hours notice for cancellations. Same-day cancellations may incur a $50 fee.",
+    "late_arrival_policy": "Patients arriving more than 15 minutes late may need to reschedule their appointment.",
+    "covid_protocols": "Masks are optional but recommended. Please stay home if you have any COVID-19 symptoms and call to reschedule.",
+    "prescription_refills": "Prescription refill requests require 48 hours notice. Contact your pharmacy or call our office.",
+    "test_results": "Test results are typically available within 3-5 business days. You will be contacted if any follow-up is needed."
+  },
+  "services": {
+    "general_services": [
+      "Annual physical exams",
+      "Preventive care",
+      "Chronic disease management",
+      "Minor injury treatment",
+      "Vaccinations",
+      "Health screenings"
+    ],
+    "specialist_referrals": "We provide referrals to trusted specialists when needed and can coordinate your care.",
+    "lab_services": "On-site lab services available for blood work and basic testing."
+  }
+}

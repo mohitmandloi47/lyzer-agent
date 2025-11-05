@@ -1,0 +1,25 @@
+# Core
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+
+# Pydantic v2
+pydantic>=2.0.0,<3.0.0
+
+# FastAPI
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# AI/ML
+openai==1.3.0
+pinecone-client==3.0.3
+
+# LangChain
+langchain-core==0.1.23
+langchain==0.1.6
+langchain-openai==0.0.5
+langchain-pinecone==0.0.3
+
+# Utilities
+tiktoken==0.5.2
+httpx==0.24.1
+pytest==7.4.0

@@ -1,0 +1,37 @@
+so as we have implemented the option 1 
+
+⚙️ Option 1 — Calendly Integration
+Goal: Build backend endpoints that simulate scheduling logic for a medical clinic.
+Key Deliverables:
+Implement mock Calendly API endpoints​
+GET /api/calendly/availability → return available slots for a given date
+and appointment type​
+POST /api/calendly/book → confirm a booking with sample patient data​
+Support multiple appointment types (Consultation, Follow-up, etc.) with correct durations​
+Demonstrate logic for:​
+detecting booked vs available slots​
+handling “no availability” scenarios​
+Return clean JSON responses matching examples in the brief​
+Preferred Stack: FastAPI (Python 3.10+)​
+(Frontend is optional; a simple API test via Postman / curl is fine.)
+
+
+
+ we now have the implement the option 2 
+
+🤖 Option 2 — FAQ System (RAG)
+Goal: Build a conversational FAQ agent that answers clinic-related queries using
+Retrieval-Augmented Generation.
+Key Deliverables:
+Ingest the provided clinic FAQ data (clinic_info.json) into a vector database (e.g.,
+ChromaDB, Pinecone etc.)​
+Create an API endpoint /api/ask-faq that accepts a user question and returns an
+LLM-based answer grounded in retrieved context​
+Ensure accuracy (no hallucination) and show 2-3 sample Q&A interactions​
+Bonus: handle simple context continuity (“what about parking?” after “where is the clinic?”)​
+Preferred Stack: FastAPI + any LLM API (OpenAI, Gemini, etc.)
+
+so now implement the option2 in the code you provided for the 1st feature 
+
+
+

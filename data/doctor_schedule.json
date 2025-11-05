@@ -1,0 +1,73 @@
+{
+  "clinic_hours": {
+    "start": "09:00",
+    "end": "17:00",
+    "lunch_break": {
+      "start": "12:00",
+      "end": "13:00"
+    }
+  },
+  "appointment_durations": {
+    "consultation": 30,
+    "followup": 15,
+    "physical": 45,
+    "specialist": 60
+  },
+  "existing_appointments": {
+    "2024-01-15": [
+      {
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "type": "consultation",
+        "patient": "John Smith"
+      },
+      {
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "type": "specialist",
+        "patient": "Jane Doe"
+      },
+      {
+        "start_time": "14:00",
+        "end_time": "14:45",
+        "type": "physical",
+        "patient": "Bob Johnson"
+      }
+    ],
+    "2024-01-16": [
+      {
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "type": "consultation",
+        "patient": "Alice Brown"
+      }
+    ],
+    "2024-01-17": [],
+    "2025-11-10": [
+      {
+        "start_time": "14:20",
+        "end_time": "14:50",
+        "type": "consultation",
+        "patient": "string",
+        "booking_id": "APPT-2025-CABF78",
+        "confirmation_code": "FD5D48",
+        "reason": "string",
+        "email": "user@example.com",
+        "phone": "+1571-4074360"
+      }
+    ],
+    "2025-11-09": [
+      {
+        "start_time": "14:30",
+        "end_time": "15:00",
+        "type": "consultation",
+        "patient": "string",
+        "booking_id": "APPT-2025-A165A5",
+        "confirmation_code": "2EEC6B",
+        "reason": "string",
+        "email": "user@example.com",
+        "phone": "808920-6079"
+      }
+    ]
+  }
+}
